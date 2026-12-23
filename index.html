@@ -1,0 +1,860 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Yadnesh Brahme | Portfolio</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+       <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: #080e1b;
+            color: white;
+            font-family: Arial, sans-serif;
+        }
+
+        /* NAVBAR */
+
+        .navbar {
+            background-color: #07172f;
+            padding: 15px 0;
+        }
+
+        .navbar-brand {
+            color: white;
+            font-size: 25px;
+            font-weight: bold;
+        }
+
+        .navbar-brand span {
+            color: #13bdf0;
+        }
+
+        .nav-link {
+            color: white !important;
+            margin: 0 8px;
+        }
+
+        .nav-link:hover {
+            color: #13bdf0 !important;
+        }
+
+        /* HOME SECTION */
+
+        .home {
+            min-height: 100vh;
+            background: linear-gradient(
+                120deg,
+                #06152d,
+                #0a2d56,
+                #06152d
+            );
+
+            display: flex;
+            align-items: center;
+            padding: 120px 0 70px;
+        }
+
+        .home h1 {
+            font-size: 55px;
+            font-weight: bold;
+        }
+
+        .home h1 span {
+            color: #13bdf0;
+        }
+
+        .home h4 {
+            color: #dce7f5;
+            margin-top: 15px;
+        }
+
+        .home p {
+            color: #b8c6d9;
+            margin-top: 20px;
+            line-height: 1.8;
+        }
+
+        .profile-img {
+            width: 340px;
+            height: 430px;
+            object-fit: cover;
+            object-position: center 20%;
+            border-radius: 20px;
+            border: 3px solid #13bdf0;
+            box-shadow: 0 0 30px rgba(19,189,240,.25);
+        }
+
+        .btn-custom {
+            background-color: #13bdf0;
+            color: #06152d;
+            padding: 12px 25px;
+            border-radius: 7px;
+            font-weight: bold;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .btn-custom:hover {
+            background-color: white;
+            color: #06152d;
+        }
+
+        .social-icons a {
+            color: white;
+            font-size: 25px;
+            margin-right: 18px;
+        }
+
+        .social-icons a:hover {
+            color: #13bdf0;
+        }
+
+        /* COMMON SECTION */
+
+        section {
+            padding: 85px 0;
+        }
+
+        .section-title {
+            font-size: 35px;
+            font-weight: bold;
+            margin-bottom: 35px;
+        }
+
+        .section-title span {
+            color: #13bdf0;
+        }
+
+        .subtitle {
+            color: #f2d36b;
+            font-family: monospace;
+        }
+
+        /* ABOUT */
+
+        .about-text {
+            color: #bdc9da;
+            line-height: 1.9;
+        }
+
+        .about-box {
+            background-color: #111e32;
+            padding: 25px;
+            border-radius: 12px;
+            border: 1px solid #263b57;
+        }
+
+        .about-box p {
+            border-bottom: 1px solid #34445a;
+            padding: 12px 0;
+        }
+
+        /* SKILLS */
+
+        .skill-card {
+            background-color: #111e32;
+            padding: 25px;
+            border-radius: 12px;
+            height: 100%;
+            border: 1px solid #263b57;
+            transition: .3s;
+        }
+
+        .skill-card:hover {
+            transform: translateY(-7px);
+            border-color: #13bdf0;
+        }
+
+        .skill-card h4 {
+            color: #13bdf0;
+            margin-bottom: 18px;
+        }
+
+        .skill-tag {
+            display: inline-block;
+            background-color: #24354d;
+            color: white;
+            padding: 7px 12px;
+            margin: 5px;
+            border-radius: 5px;
+            font-size: 14px;
+        }
+
+        /* PROJECTS */
+
+        .project-card {
+            background-color: #111e32;
+            padding: 25px;
+            border-radius: 12px;
+            height: 100%;
+            border: 1px solid #263b57;
+            transition: .3s;
+        }
+
+        .project-card:hover {
+            transform: translateY(-7px);
+            border-color: #13bdf0;
+        }
+
+        .project-card i {
+            color: #13bdf0;
+            font-size: 35px;
+        }
+
+        .project-card h4 {
+            margin-top: 18px;
+        }
+
+        .project-card p {
+            color: #bdc9da;
+            line-height: 1.7;
+        }
+
+        /* EDUCATION */
+
+        .education-box {
+            background-color: #111e32;
+            padding: 30px;
+            border-radius: 12px;
+            border-left: 4px solid #13bdf0;
+        }
+
+        .education-box h4 {
+            color: #13bdf0;
+        }
+
+        /* RESUME */
+
+        .resume-box {
+            background-color: #102746;
+            padding: 40px;
+            border-radius: 15px;
+        }
+
+        /* CONTACT */
+
+        .contact-card {
+            background-color: #111e32;
+            padding: 25px;
+            border-radius: 12px;
+            border: 1px solid #263b57;
+            height: 100%;
+        }
+
+        .contact-card i {
+            font-size: 30px;
+            color: #13bdf0;
+        }
+
+        .contact-card a {
+            color: white;
+            text-decoration: none;
+            overflow-wrap: anywhere;
+        }
+
+        /* FOOTER */
+
+        footer {
+            background-color: #061329;
+            padding: 25px;
+            text-align: center;
+            color: #bdc9da;
+        }
+
+        /* RESPONSIVE */
+
+        @media(max-width: 768px) {
+
+            .home {
+                text-align: center;
+            }
+
+            .home h1 {
+                font-size: 38px;
+            }
+
+            .profile-img {
+                width: 270px;
+                height: 340px;
+                margin-top: 30px;
+            }
+
+            .social-icons {
+                margin-top: 20px;
+            }
+
+        }
+
+    </style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+
+    <div class="container">
+
+        <a class="navbar-brand" href="#home">
+            Yadnesh Brahme<span>.</span>
+        </a>
+
+        <button class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#menu">
+
+            <span class="navbar-toggler-icon"></span>
+
+        </button>
+
+        <div class="collapse navbar-collapse" id="menu">
+
+            <ul class="navbar-nav ms-auto">
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#home">Home</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#about">About</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#skills">Skills</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#projects">Projects</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#education">Education</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#resume">Resume</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#contact">Contact</a>
+                </li>
+
+            </ul>
+
+        </div>
+
+    </div>
+
+</nav>
+
+
+<!-- HOME SECTION -->
+
+<section class="home" id="home">
+
+    <div class="container">
+
+        <div class="row align-items-center">
+
+            <div class="col-lg-7">
+
+                <p class="subtitle">$ hello, world</p>
+
+                <h1>
+                    Hi, I'm<br>
+                    <span>Yadnesh Brahme</span>
+                </h1>
+
+                <h4>
+                    B.Tech Student | AI & Data Science
+                </h4>
+
+                <p>
+                    I am a B.Tech student at Savitribai Phule Pune University.
+                    I am a passionate technology enthusiast interested in
+                    Artificial Intelligence, Data Science and Web Development.
+
+                    I enjoy learning new technologies,
+                    building projects and solving
+                    real-world problems.
+                </p>
+
+                <br>
+
+                <a href="#projects" class="btn-custom">
+                    View Projects
+                </a>
+
+                <a href="#contact"
+                class="btn btn-outline-light ms-2">
+                    Contact Me
+                </a>
+
+                <div class="social-icons mt-4">
+
+                    <a href="https://www.linkedin.com/in/yadnesh-brahme-318a09457"
+                       target="_blank">
+                        <i class="bi bi-linkedin"></i>
+                    </a>
+
+                    <a href="https://github.com/yadneshbrahme-hub"
+                       target="_blank">
+                        <i class="bi bi-github"></i>
+                    </a>
+
+                    <a href="mailto:yadneshbrahme@gmail.com">
+                        <i class="bi bi-envelope"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div 
+            class="col-lg-5 text-center">
+            <img src="assets/profile.jpg"
+                class="profile-img"
+                alt="Yadnesh Brahme">
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ABOUT SECTION -->
+
+<section id="about">
+
+    <div class="container">
+
+        <p class="subtitle">$ cat about.md</p>
+
+        <h2 class="section-title">
+            About <span>Me</span>
+        </h2>
+
+        <div class="row align-items-center">
+
+            <div class="col-lg-6">
+
+                <p class="about-text">
+                    I am a B.Tech student at Savitribai Phule Pune University.
+
+                    I have an interest in programming,
+                    machine learning, data analysis and
+                    modern web technologies.
+
+                    I enjoy learning new technologies,
+                    building practical projects and solving
+                    real-world problems.
+
+                    My goal is to improve my technical
+                    knowledge and develop innovative
+                    solutions through practical projects.
+                </p>
+
+            </div>
+
+            <div class="col-lg-6">
+
+                <div class="about-box">
+
+                    <p>
+                        <strong>Education:</strong>
+                        B.Tech AI & Data Science
+                    </p>
+
+                    <p>
+                        <strong>University:</strong>
+                        Savitribai Phule Pune University
+                    </p>
+
+                    <p>
+                        <strong>Location:</strong>
+                        Nashik, Maharashtra
+                    </p>
+
+                    <p>
+                        <strong>Languages:</strong>
+                        English, Hindi, Marathi
+                    </p>
+
+                    <p>
+                        <strong>Interest:</strong>
+                        AI, Data Science, Web Development
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- SKILLS SECTION -->
+
+<section id="skills">
+
+    <div class="container">
+
+        <p class="subtitle">$ cat skills.txt</p>
+
+        <h2 class="section-title">
+            Technical <span>Skills</span>
+        </h2>
+
+        <div class="row g-4">
+
+            <div class="col-md-6 col-lg-4">
+
+                <div class="skill-card">
+
+                    <h4>
+                        <i class="bi bi-code-slash"></i>
+                        Programming
+                    </h4>
+
+                    <span class="skill-tag">C</span>
+                    <span class="skill-tag">Python</span>
+                    <span class="skill-tag">C++</span>
+                </div>
+
+            </div>
+
+
+            <div class="col-md-6 col-lg-4">
+
+                <div class="skill-card">
+
+                    <h4>
+                        <i class="bi bi-globe"></i>
+                        Web Development
+                    </h4>
+
+                    <span class="skill-tag">HTML</span>
+                    <span class="skill-tag">CSS</span>
+                    <span class="skill-tag">Bootstrap</span>
+                    <span class="skill-tag">JavaScript</span>
+
+                </div>
+
+            </div>
+
+
+            <div class="col-md-6 col-lg-4">
+
+                <div class="skill-card">
+
+                    <h4>
+                        <i class="bi bi-robot"></i>
+                        AI & Data Science
+                    </h4>
+
+                    <span class="skill-tag">NumPy</span>
+                    <span class="skill-tag">Pandas</span>
+                    <span class="skill-tag">Matplotlib</span>
+                    <span class="skill-tag">Seaborn</span>
+                </div>
+
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+
+                <div class="skill-card">
+
+                    <h4>
+                        <i class="bi bi-tools"></i>
+                        Tools
+                    </h4>
+
+                    <span class="skill-tag">VS Code</span>
+                    <span class="skill-tag">Jupyter</span>
+                    <span class="skill-tag">Git</span>
+                    <span class="skill-tag">GitHub</span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- PROJECTS SECTION -->
+
+<section id="projects">
+
+    <div class="container">
+
+        <p class="subtitle">$ ls ./projects</p>
+
+        <h2 class="section-title">
+            My <span>Projects</span>
+        </h2>
+
+        <div class="row g-4">
+
+            <div class="col-md-6 col-lg-4">
+
+                <div class="project-card">
+
+                    <i class="bi bi-person-video3"></i>
+
+                    <h4>Virtual Saree Draping App</h4>
+
+                    <p>
+                        An AI-based mobile application
+                        concept for virtually trying
+                        different saree styles using
+                        uploaded images.
+                    </p>
+
+                    <span class="skill-tag">AI</span>
+                    <span class="skill-tag">Computer Vision</span>
+
+                </div>
+
+            </div>
+
+
+            
+
+            
+            <!-- Project 2 -->
+<div class="col-md-6 col-lg-4">
+    <div class="project-card">
+        <div class="project-icon">
+            <i class="bi bi-person-workspace"></i>
+        </div>
+
+        <h4>Personal Portfolio Website</h4>
+
+        <p>
+            A professional and responsive personal portfolio website
+            developed using HTML, CSS and Bootstrap. It showcases my
+            profile, education, technical skills, projects and contact
+            information.
+        </p>
+
+        <div class="project-tech">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>Bootstrap</span>
+            <span>JavaScript</span>
+        </div>
+
+        <a href="https://github.com/yadneshbrahme-hub"
+           target="_blank"
+           class="btn btn-outline-info mt-3">
+            <i class="bi bi-github"></i> View GitHub
+        </a>
+    </div>
+</div>     
+    </div>
+
+</section>
+
+
+<!-- EDUCATION SECTION -->
+
+<section id="education">
+
+    <div class="container">
+
+        <p class="subtitle">$ cat education.log</p>
+
+        <h2 class="section-title">
+            My <span>Education</span>
+        </h2>
+
+        <div class="education-box">
+
+            <h4>B.Tech – AI & Data Science</h4>
+
+            <h5>Savitribai Phule Pune University</h5>
+
+            <p class="text-secondary">
+                Nashik, Maharashtra, India
+            </p>
+
+            <p>
+                Currently pursuing undergraduate
+                engineering studies with an interest
+                in programming, AI and Data Science.
+            </p>
+
+            <span class="skill-tag">
+                Currently Pursuing
+            </span>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- RESUME SECTION -->
+
+<section id="resume">
+
+    <div class="container">
+
+        <div class="resume-box">
+
+            <p class="subtitle">$ file resume.pdf</p>
+
+            <h2 class="section-title">
+                My <span>Resume</span>
+            </h2>
+
+            <p>
+                View my resume to know more about
+                my education, skills and projects.
+            </p>
+
+            <a href="assets/resume.png"
+            class="btn-custom"
+            download>
+                <i class="bi bi-download"></i>
+                Download Resume
+            </a>
+
+            <a href="assets/resume.png"
+            target="_blank"
+            class="btn btn-outline-light ms-2">
+                View Resume
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CONTACT SECTION -->
+
+<section id="contact">
+
+    <div class="container">
+
+        <p class="subtitle">$ ping yadnesh</p>
+
+        <h2 class="section-title">
+            Contact <span>Me</span>
+        </h2>
+
+        <div class="row g-4">
+
+            <div class="col-md-4">
+
+                <div class="contact-card">
+
+                    <i class="bi bi-envelope"></i>
+
+                    <h5 class="mt-3">Email</h5>
+
+                    <a href="mailto:yadneshbrahme@gmail.com">
+                        yadneshbrahme@gmail.com
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <div class="col-md-4">
+
+                <div class="contact-card">
+
+                    <i class="bi bi-linkedin"></i>
+
+                    <h5 class="mt-3">LinkedIn</h5>
+
+                    <a href="https://www.linkedin.com/in/yadnesh-brahme-318a09457"
+                       target="_blank">
+                        My LinkedIn Profile
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <div class="col-md-4">
+
+                <div class="contact-card">
+
+                    <i class="bi bi-github"></i>
+
+                    <h5 class="mt-3">GitHub</h5>
+
+                    <a href="https://github.com/yadneshbrahme-hub"
+                       target="_blank">
+                        My GitHub Profile
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+    <p>
+        Built by <strong>Yadnesh Brahme</strong>
+    </p>
+
+    <p>
+        Learn | Build | Innovate
+    </p>
+
+    <p class="mb-0">
+        © 2026 All Rights Reserved
+    </p>
+
+</footer>
+
+
+<!-- Bootstrap JavaScript -->
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
